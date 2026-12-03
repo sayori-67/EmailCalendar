@@ -11,4 +11,4 @@ print(f'{now} сейчас ')
 if now >= task_time:
     print(task)
 else:
-    print('私はこるですか')
+    print('私はこれにです')
